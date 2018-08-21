@@ -3,3 +3,4 @@
 * **CTRL-Y**: Redo
 * **DEL**: Delete Selected States
 * **ESC**: Exit
+* **ESC**: Exit
