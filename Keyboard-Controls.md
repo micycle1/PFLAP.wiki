@@ -3,4 +3,5 @@
 * **CTRL-Y**: Redo
 * **DEL**: Delete Selected States
 * **ESC**: Exit
-* **ESC**: Exit
+* **LEFT**: Step backward (Step-state mode only)
+* **RIGHT**: Step forward (Step-state mode only)
