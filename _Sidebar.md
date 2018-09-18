@@ -1,8 +1,8 @@
-# PFLAP Wiki
+# My menu
 * [Home][home]
-* [Technical documentation][Keyboard Controls]
+* [Technical documentation][techdocs]
 * [User manual][usermanual]
 
-[home]: https://github.com/micycle1/PFLAP/wiki
-[techdocs]: https://github.com/myproject/wiki/Technical-documentation
+[home]: https://github.com/myproject/wiki/Home
+[techdocs]: https://github.com/micycle1/PFLAP/wiki/Keyboard-Controls
 [usermanual]: https://github.com/myproject/wiki/User-manual
