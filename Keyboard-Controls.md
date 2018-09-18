@@ -1,7 +1,17 @@
 ## Keyboard Controls
-* **CTRL-Z**: Undo
-* **CTRL-Y**: Redo
+
+### General
 * **DEL**: Delete Selected States
 * **ESC**: Exit
-* **LEFT**: Step backward (Step-state mode only)
-* **RIGHT**: Step forward (Step-state mode only)
+* **F11**: Toggle Fullscreen
+
+### History
+* **CTRL-Z**: Undo
+* **CTRL-Y**: Redo
+* **CTRL-H**: Toggle History List GUI
+
+### Stepping Mode
+* **LEFT**: Step Backward
+* **RIGHT**: Step Forward
+
+
