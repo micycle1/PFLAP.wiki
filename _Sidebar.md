@@ -1,9 +1,12 @@
-# My menu
+### Assorted
 * [Home][home]
+* [Keyboard Controls][controls]
 ### Running Automata
-  * [Technical documentation][techdocs]
-* [User manual][usermanual]
+  * [Fast][fast_run]
+  * [Stepping][step]
+
 
 [home]: https://github.com/myproject/wiki/Home
-[techdocs]: https://github.com/micycle1/PFLAP/wiki/Keyboard-Controls
-[usermanual]: https://github.com/myproject/wiki/User-manual
+[controls]: https://github.com/micycle1/PFLAP/wiki/Keyboard-Controls
+[fast_run]: https://github.com/micycle1/PFLAP/wiki/Fast-Run-Mode
+[step]: https://github.com/micycle1/PFLAP/wiki/Step-Mode
