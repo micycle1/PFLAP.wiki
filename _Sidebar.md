@@ -1,5 +1,6 @@
 # My menu
 * [Home][home]
+* Running Automata
 * [Technical documentation][techdocs]
 * [User manual][usermanual]
 
