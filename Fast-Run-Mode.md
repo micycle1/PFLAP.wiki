@@ -1,0 +1,1 @@
+Fast-run is a non-interactive way to quickly test whether your automata accepts a given input.
